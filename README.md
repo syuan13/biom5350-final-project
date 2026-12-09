@@ -44,7 +44,7 @@ The submitter's `RAW.tar` for GSE141910 contains processed, per-sample expressio
 - The script fits all retained genes within each dataset, then extracts the three genes in the plan. It calculates individual 95% moderated _t_ intervals and applies Benjamini–Hochberg across all nine panel P values (three genes × three comparisons). A positive effect indicates higher expression than the relevant control. `q_BH9` is the adjusted P value. For a percent change, calculate `100 * (2^log2FC - 1)`. No combined cross-study P value or formal HET-to-HOM test is used.
 - `scripts/figures.R` draws Figure 1 in PNG and vector PDF format and creates the [within-study PCA plots](outputs/pca_qc.pdf). PCA uses the 500 most variable genes within each dataset, centers genes, and keeps their native log-scale variability. All eligible samples were retained.
 - `outputs/` also holds the sample rosters, PCA coordinates, gene counts before/after filtering, and R session record. `report/` contains the PDF and editable Word copy of the report.
-- `ai/` contains the [implementation plan](ai/implementation_plan.md) and [available project chat excerpts](ai/project_chat_notes.md). 
+- `ai/` contains the [implementation plan](ai/implementation_plan.md) and [project chat history](ai/project_chat_notes.md). 
 
 ## Sources cited in the report
 
