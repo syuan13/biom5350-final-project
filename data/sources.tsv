@@ -1,0 +1,5 @@
+file	sha256	url
+GSE224129_raw_counts_GRCh38.p13_NCBI.tsv.gz	dc92186e085d8e464c9a5f2b0a83f9b884f1b8738a3bf9842856b0df2a52ccee	https://www.ncbi.nlm.nih.gov/geo/download/?type=rnaseq_counts&acc=GSE224129&format=file&file=GSE224129_raw_counts_GRCh38.p13_NCBI.tsv.gz
+GSE224129_series_matrix.txt.gz	30f9c1663c1d6400f1e2500240cdf6b160d7adf7d65c27c093d54faa10fbee0e	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE224nnn/GSE224129/matrix/GSE224129_series_matrix.txt.gz
+GSE141910_RAW.tar	7b0aba1331a63a9920a1efea5bb4b16ccddba608461189854a7506ca06fb47fb	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE141nnn/GSE141910/suppl/GSE141910_RAW.tar
+GSE141910_series_matrix.txt.gz	b7b0bca21624e0836d29b941109bc22744134af44132d9d1cdfdaa41abd09632	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE141nnn/GSE141910/matrix/GSE141910_series_matrix.txt.gz

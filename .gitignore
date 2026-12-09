@@ -1,0 +1,10 @@
+
+# Exclude downloaded input datasets
+/data/downloads/
+
+# Exclude temporary and system files
+.Rhistory
+.RData
+.DS_Store
+__pycache__/
+*.pyc
