@@ -53,7 +53,7 @@ The submitter's `RAW.tar` for GSE141910 contains processed, per-sample expressio
 3. MAGNet consortium. RNA sequencing of the left ventricle from non-failing donors and heart failure samples. [GSE141910](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141910). A publication linked to this resource is Tan WLW, et al. Epigenomes of human hearts reveal new genetic variants relevant for cardiac disease and phenotype. _Circulation Research_. 2020. [Article](https://doi.org/10.1161/CIRCRESAHA.120.317254)
 4. Ritchie ME, et al. limma powers differential expression analyses for RNA-sequencing and microarray studies. _Nucleic Acids Research_. 2015. [Article](https://doi.org/10.1093/nar/gkv007)
 5. Clough E, et al. NCBI GEO: archive for gene expression and epigenomics data sets: 23-year update. _Nucleic Acids Research_. 2024. [Article](https://doi.org/10.1093/nar/gkad965)
-6. Kranias EG, et al. Modulation of cardiac contractility by the phospholamban/SERCA2a regulatome. _Circulation Research_. 2012. Article
+6. Kranias EG, Hajjar RJ. Modulation of cardiac contractility by the phospholamban/SERCA2a regulatome. *Circulation Research*. 2012. [Article](https://doi.org/10.1161/CIRCRESAHA.111.259754)
 
 ## CoCalc data setup
 
