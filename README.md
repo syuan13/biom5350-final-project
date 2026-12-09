@@ -54,3 +54,20 @@ The submitter's `RAW.tar` for GSE141910 contains processed, per-sample expressio
 4. Ritchie ME, et al. limma powers differential expression analyses for RNA-sequencing and microarray studies. _Nucleic Acids Research_. 2015. [Article](https://doi.org/10.1093/nar/gkv007)
 5. Clough E, et al. NCBI GEO: archive for gene expression and epigenomics data sets: 23-year update. _Nucleic Acids Research_. 2024. [Article](https://doi.org/10.1093/nar/gkad965)
 6. Kranias EG, et al. Modulation of cardiac contractility by the phospholamban/SERCA2a regulatome. _Circulation Research_. 2012. Article
+
+## CoCalc data setup
+
+The submitted datasets are stored in
+`~/P00_Final_Project_Data/Final_Project/downloads/`.
+
+After cloning the repository into your CoCalc home folder,
+run these commands from the repository root:
+
+```bash
+mkdir -p data/downloads
+cp -R ~/P00_Final_Project_Data/Final_Project/downloads/. data/downloads/
+bash run.sh
+```
+
+The display item of merit is Figure 1, generated at
+`outputs/figure1.png` and `outputs/figure1.pdf`.
